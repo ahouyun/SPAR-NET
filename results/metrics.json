@@ -1,0 +1,34 @@
+{
+  "source": "SPAR-Net manuscript result tables",
+  "metric_note": "Mean and standard deviation are reported at manuscript precision; HD is in millimeters.",
+  "datasets": {
+    "ACDC": {
+      "dice": {
+        "LV": {"mean": 0.94, "std": 0.02},
+        "MYO": {"mean": 0.86, "std": 0.04},
+        "RV": {"mean": 0.94, "std": 0.01},
+        "average": {"mean": 0.91, "std": 0.01}
+      },
+      "hd_mm": {
+        "LV": {"mean": 7.22, "std": 1.57},
+        "MYO": {"mean": 7.04, "std": 1.80},
+        "RV": {"mean": 4.11, "std": 0.80},
+        "average": {"mean": 6.12, "std": 0.85}
+      }
+    },
+    "MSCMRseg": {
+      "dice": {
+        "LV": {"mean": 0.92, "std": 0.04},
+        "MYO": {"mean": 0.84, "std": 0.04},
+        "RV": {"mean": 0.90, "std": 0.05},
+        "average": {"mean": 0.89, "std": 0.04}
+      },
+      "hd_mm": {
+        "LV": {"mean": 7.97, "std": 3.40},
+        "MYO": {"mean": 8.65, "std": 2.51},
+        "RV": {"mean": 10.29, "std": 2.71},
+        "average": {"mean": 8.97, "std": 1.82}
+      }
+    }
+  }
+}

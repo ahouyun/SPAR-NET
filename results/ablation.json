@@ -1,0 +1,18 @@
+{
+  "source": "SPAR-Net manuscript ablation table",
+  "metrics": ["dice", "hd_mm", "hd95_mm"],
+  "datasets": {
+    "ACDC": {
+      "SPAR-Net": [0.92, 6.08, 1.95],
+      "w/o semantic region": [0.92, 6.45, 1.94],
+      "w/o cross-slice propagation": [0.92, 6.12, 1.97],
+      "w/o class competition": [0.92, 6.11, 1.99]
+    },
+    "MSCMRseg": {
+      "SPAR-Net": [0.89, 8.83, 3.91],
+      "w/o semantic region": [0.84, 10.63, 4.90],
+      "w/o cross-slice propagation": [0.84, 10.80, 4.93],
+      "w/o class competition": [0.89, 8.72, 3.88]
+    }
+  }
+}

@@ -13,7 +13,10 @@ three complementary components:
 - Multi-Class Boundary Negotiation preserves competing foreground hypotheses at
   ambiguous interfaces.
 
-![SPAR-Net framework](results/figures/framework.png)
+![SPAR-Net training schematic with two illustrated short-axis slices from one cardiac volume](results/figures/framework.png)
+
+The [GitHub appendix](docs/appendix.md) contains the revised Fig. 1 caption
+and explains how the cross-slice propagation gates use neighboring slices.
 
 ## Repository layout
 
